@@ -19,11 +19,11 @@
 - [ ] delete placeholder files raw_data folders
 - [ ] import the editable analysis submodule in vscode terminal
 ~~~ 
-git submodule add https://github.com/YOUR_USERNAME/punctalyze.git punctalyze 
+git submodule add https://github.com/TemiladeOluwasesin/punctalyze-TVO.git punctalyze-TVO 
 ~~~
 ^^^ this adds your forked 'punctalyze' pipeline to this experiment repository
 ~~~ 
-git submodule add -b branch_name https://github.com/YOUR_USERNAME/punctalyze punctalyze 
+git submodule add -b branch_name https://github.com/TemiladeOluwasesin/punctalyze-TVO punctalyze-TVO 
 ~~~
 ^^^^ this adds your forked 'punctalyze' pipeline to this experiment repository, specifically the branch specified with '-b <branch_name>'
 
